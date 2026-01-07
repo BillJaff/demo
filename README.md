@@ -6,3 +6,4 @@ This is going to be my notes file.
 
 - Talked for a bit
 - Used markdown VSCode
+- Edited a markdown file in GitHub
